@@ -1,6 +1,6 @@
 {
   "name": "bog_pazzle",
-  "version": "0.0.20261222145242",
+  "version": "0.0.20261223144349",
   "exports": {
     "node": {
       "import": "./node.mjs",
